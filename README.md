@@ -1,4 +1,4 @@
-[![Jacobo Taboada Esteban — Software Engineering and Applied AI. From A Coruña to Madrid, illustrated by the Tower of Hercules and Puerta de Alcalá.](./assets/madrid.svg)](https://jacobo-taboada-portfolio.vercel.app/)
+[![Jacobo Taboada Esteban — Software Engineering and Applied AI. A Coruña, Madrid and Purdue, illustrated by the Tower of Hercules, Puerta de Alcalá and Purdue Bell Tower.](./assets/madrid.svg)](https://jacobo-taboada-portfolio.vercel.app/)
 
 I’m from **A Coruña** and now live in **Madrid**, where I’m finishing my degree in Data Science and Engineering at **UC3M**. I also studied abroad at **Purdue University** in Indiana, USA.
 
