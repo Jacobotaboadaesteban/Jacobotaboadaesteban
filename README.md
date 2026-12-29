@@ -1,13 +1,13 @@
-[![Jacobo Taboada Esteban — Software Engineering and Applied AI, Madrid. Illustration of the Puerta de Alcalá.](./assets/madrid.svg)](https://jacobo-taboada-portfolio.vercel.app/)
+[![Jacobo Taboada Esteban — Software Engineering and Applied AI. From A Coruña to Madrid, illustrated by the Tower of Hercules and Puerta de Alcalá.](./assets/madrid.svg)](https://jacobo-taboada-portfolio.vercel.app/)
 
-I’m **Jacobo**, a final-year Data Science and Engineering student at **UC3M**. I built [Pulso](https://github.com/Jacobotaboadaesteban/pulso) to plan my week, and I turned [my portfolio](https://jacobo-taboada-portfolio.vercel.app/) into a bar where every glass opens a different project.
+I’m from **A Coruña** and now live in **Madrid**, where I’m finishing my degree in Data Science and Engineering at **UC3M**.
 
-Right now I’m building **MemorIA**, a digital health prototype with three user roles, built with Flutter and Firebase.
+At **Spaulding Ridge**, I build financial data models that help managers understand why results differ from budget. Outside work, I’m developing **MemorIA**, a digital health app built with Flutter and Firebase.
 
-### Three details worth a look
+### Inside the code
 
-- **[Pulso](https://github.com/Jacobotaboadaesteban/pulso/blob/main/lib/focus.ts)** · Two workouts on Tuesday count as one gym day. [Here’s the test](https://github.com/Jacobotaboadaesteban/pulso/blob/main/scripts/check-focus.mjs) that keeps that rule intact.
-- **[Portfolio](https://github.com/Jacobotaboadaesteban/jacobo-taboada-portfolio/blob/main/src/components/bar-art.tsx)** · I drew the glasses in SVG and built [two ways to browse the same projects](https://github.com/Jacobotaboadaesteban/jacobo-taboada-portfolio/blob/main/src/components/portfolio.tsx).
-- **[FaceID-Desk](https://github.com/Jacobotaboadaesteban/FaceID-Desk-GitHub/blob/main/jtaboad/calibrate.py)** · How I set the similarity threshold for matching a webcam image to an enrolled face.
+- **[Pulso](https://github.com/Jacobotaboadaesteban/pulso/blob/main/lib/focus.ts)** · My goal is four gym days a week. Two workouts on Tuesday count as one day. [Here’s the test](https://github.com/Jacobotaboadaesteban/pulso/blob/main/scripts/check-focus.mjs) that keeps that rule intact.
+- **[Portfolio](https://github.com/Jacobotaboadaesteban/jacobo-taboada-portfolio/blob/main/src/components/bar-art.tsx)** · I turned my projects into an illustrated bar. [Pick a glass or browse the menu](https://github.com/Jacobotaboadaesteban/jacobo-taboada-portfolio/blob/main/src/components/portfolio.tsx).
+- **[FaceID-Desk](https://github.com/Jacobotaboadaesteban/FaceID-Desk-GitHub/blob/main/jtaboad/calibrate.py)** · I calibrated a similarity threshold to match a live webcam image against a stored face embedding.
 
 **[Explore the portfolio ↗](https://jacobo-taboada-portfolio.vercel.app/)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/jacobo-taboada-esteban-b6499a177/)
