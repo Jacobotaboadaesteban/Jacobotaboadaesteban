@@ -2,8 +2,6 @@
 
 I’m from **A Coruña** and now live in **Madrid**, where I’m finishing my degree in Data Science and Engineering at **UC3M**.
 
-At **Spaulding Ridge**, I build financial data models that help managers understand why results differ from budget. Outside work, I’m developing **MemorIA**, a digital health app built with Flutter and Firebase.
-
 ### Inside the code
 
 - **[Pulso](https://github.com/Jacobotaboadaesteban/pulso/blob/main/lib/focus.ts)** · My goal is four gym days a week. Two workouts on Tuesday count as one day. [Here’s the test](https://github.com/Jacobotaboadaesteban/pulso/blob/main/scripts/check-focus.mjs) that keeps that rule intact.
